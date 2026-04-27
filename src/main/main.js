@@ -1055,7 +1055,7 @@ if (app.isPackaged) {
     // But we can explicitly set it to ensure it works
     autoUpdater.setFeedURL({
       provider: 'github',
-      owner: 'p-stream',
+      owner: 'xp-technologies-dev',
       repo: 'p-stream-desktop',
     });
     console.log('Auto-updater configured for GitHub releases');
@@ -1116,7 +1116,7 @@ autoUpdater.on('update-available', (info) => {
               await checkAndAutoUpdate();
             } else if (result.response === 1) {
               // Open Releases Page button
-              shell.openExternal('https://github.com/p-stream/p-stream-desktop/releases');
+              shell.openExternal('https://github.com/xp-technologies-dev/p-stream-desktop/releases');
             }
           })
           .catch(console.error);
@@ -1416,7 +1416,7 @@ app.whenReady().then(async () => {
   // IPC handler for opening releases page in external browser
   ipcMain.handle('openReleasesPage', () => {
     try {
-      shell.openExternal('https://github.com/p-stream/p-stream-desktop/releases');
+      shell.openExternal('https://github.com/xp-technologies-dev/p-stream-desktop/releases');
       return { success: true };
     } catch (error) {
       console.error('Failed to open releases page:', error);

@@ -12,7 +12,7 @@ const PRELOAD = path.join(__dirname, '..', 'preload');
 const UPDATER = path.join(__dirname, '..', 'updater');
 
 // GitHub repository configuration
-const GITHUB_OWNER = 'p-stream';
+const GITHUB_OWNER = 'xp-technologies-dev';
 const GITHUB_REPO = 'p-stream-desktop';
 
 // Updater window reference
