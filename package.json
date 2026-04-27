@@ -43,7 +43,7 @@
     },
     "publish": {
       "provider": "github",
-      "owner": "p-stream",
+      "owner": "xp-technologies-dev",
       "repo": "p-stream-desktop"
     },
     "files": [
