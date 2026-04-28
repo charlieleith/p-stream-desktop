@@ -405,7 +405,8 @@ function createWindow() {
             .settings-btn {
               position: absolute;
               bottom: 20px;
-              left: 1/2;
+              left: 50%;
+              transform: translateX(-50%);
               padding: 10px 20px;
               background: #5865f2;
               color: #ffffff;
